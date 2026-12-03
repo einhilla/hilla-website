@@ -1,0 +1,9 @@
+// Cloudflare hosting config: serves this folder as a static site.
+// Files listed in .assetsignore are kept in the repo but never published.
+{
+  "name": "hilla-website",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./"
+  }
+}

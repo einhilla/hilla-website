@@ -1,0 +1,13 @@
+# Files in the repo that must not be published on the live site.
+.git
+.gitignore
+.assetsignore
+.claude
+.DS_Store
+**/.DS_Store
+node_modules
+wrangler.jsonc
+.wrangler
+docs
+tools
+design-system.html
