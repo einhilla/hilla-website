@@ -1698,3 +1698,11 @@ html.a11y-no-motion [data-reveal] > * {
   opacity: 1 !important;
   transform: none !important;
 }
+/* Turning on reduced motion mid-visit, or printing, shows everything at once */
+@media (prefers-reduced-motion: reduce), print {
+  [data-reveal] > * {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
