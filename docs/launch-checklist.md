@@ -35,7 +35,7 @@ Tick items off with `[x]` as they're done.
 
 ## Google search
 
-Already in the code: `robots.txt`, `sitemap.xml`, a canonical address on every page, business details for Google (home page), and `_redirects`, which sends the old Wix addresses Google has indexed (`/אודות`, `/תחומי-עיסוק`, `/מאמרים`, `/post/…`) to the new pages.
+Already in the code: `robots.txt`, `sitemap.xml`, a canonical address on every page, business details for Google (home page), and `worker.js`, which sends the old Wix addresses Google has indexed (`/אודות`, `/תחומי-עיסוק`, `/מאמרים`, `/post/…`) to the new pages.
 
 - [ ] Go live: deploy, so www.ein-law.com serves this site instead of Wix (today it still serves the old Wix site)
 - [ ] Cloudflare → ein-law.com → Rules → Redirect Rules: add the "Redirect from root to WWW" template, so `ein-law.com` sends visitors (and Google) to `www.ein-law.com`

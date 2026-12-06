@@ -11,3 +11,4 @@ wrangler.jsonc
 docs
 tools
 design-system.html
+worker.js

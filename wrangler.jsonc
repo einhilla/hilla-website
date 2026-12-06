@@ -3,8 +3,11 @@
 {
   "name": "hilla-website",
   "compatibility_date": "2026-12-01",
+  // worker.js only runs when no file matches: it redirects the old Wix addresses.
+  "main": "worker.js",
   "assets": {
-    "directory": "./"
+    "directory": "./",
+    "binding": "ASSETS"
   },
   // Keeps the temporary *.workers.dev address working as a preview link.
   "workers_dev": true,
