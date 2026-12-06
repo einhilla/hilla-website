@@ -5,5 +5,13 @@
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./"
-  }
+  },
+  // Keeps the temporary *.workers.dev address working as a preview link.
+  "workers_dev": true,
+  "preview_urls": false,
+  // The site's own domain. Cloudflare creates the DNS records and certificates.
+  "routes": [
+    { "pattern": "www.ein-law.com", "custom_domain": true },
+    { "pattern": "ein-law.com", "custom_domain": true }
+  ]
 }
