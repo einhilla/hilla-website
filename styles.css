@@ -1311,16 +1311,6 @@ html.a11y-font .a11y__title { font-weight: 700 !important; }
 
 .statement a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 
-.statement__contact {
-  display: grid;
-  grid-template-columns: max-content 1fr;
-  gap: 6px 24px;
-  margin: 0 0 16px;
-}
-
-.statement__contact dt { font-weight: 700; }
-.statement__contact dd { margin: 0; }
-
 @media (max-width: 760px) {
   .statement { padding-top: 112px; }
   .statement__title { font-size: 2.25rem; }

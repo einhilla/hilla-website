@@ -18,15 +18,9 @@ Tick items off with `[x]` as they're done.
 
 ## Accessibility page — `accessibility.html`
 
-- [ ] Fill in the accessibility coordinator details (all `[placeholder]` fields):
-  - [ ] Name — `[שם רכז/ת הנגישות]`
-  - [ ] Phone — `[מספר טלפון]`
-  - [ ] Email — `[כתובת דוא"ל]`
-  - [ ] Office address — `[כתובת]`
-- [ ] "הסדרי נגישות במשרד": describe the office's physical accessibility (parking, entrance, elevator, restroom), or delete the section if there's no public office
+- [ ] The statement has no contact details for accessibility requests (the coordinator and office sections were removed on 6 Dec 2026). The regulations expect a statement to say how to reach the accessibility coordinator, so confirm with Hilla before launch.
 - [ ] Re-check the "הסתייגויות" (limitations) list still matches the site
-- [ ] Update "עדכון אחרון" (last updated) to the publish date
-- [ ] Remove the `<!-- TODO -->` comments once filled in
+- [ ] Update "עדכון אחרון" (last updated) to the publish date if the text changes again
 
 ## Connect analytics — `analytics.js`
 
