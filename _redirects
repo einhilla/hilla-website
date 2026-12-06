@@ -1,9 +1,16 @@
 # Old addresses from the previous (Wix) site, which Google still has indexed.
 # A permanent (301) redirect hands each one's search ranking to the new page.
-/תחומי-עיסוק /#services 301
-/copy-of-תחומי-עיסוק /#services 301
-/אודות /#about 301
-/מאמרים /#blog 301
-/post/תקנות-חדשות-דירה-מקבלן-הוכחת-השלמת-בניה-ומסירה /blog-dira-mekablan 301
+# Hebrew addresses must be written percent-encoded (as browsers send them): the live
+# server ignores them otherwise. The readable form is in the comment above each one.
+# /תחומי-עיסוק
+/%D7%AA%D7%97%D7%95%D7%9E%D7%99-%D7%A2%D7%99%D7%A1%D7%95%D7%A7 /#services 301
+# /copy-of-תחומי-עיסוק
+/copy-of-%D7%AA%D7%97%D7%95%D7%9E%D7%99-%D7%A2%D7%99%D7%A1%D7%95%D7%A7 /#services 301
+# /אודות
+/%D7%90%D7%95%D7%93%D7%95%D7%AA /#about 301
+# /מאמרים
+/%D7%9E%D7%90%D7%9E%D7%A8%D7%99%D7%9D /#blog 301
+# /post/תקנות-חדשות-דירה-מקבלן-הוכחת-השלמת-בניה-ומסירה
+/post/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA-%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%93%D7%99%D7%A8%D7%94-%D7%9E%D7%A7%D7%91%D7%9C%D7%9F-%D7%94%D7%95%D7%9B%D7%97%D7%AA-%D7%94%D7%A9%D7%9C%D7%9E%D7%AA-%D7%91%D7%A0%D7%99%D7%94-%D7%95%D7%9E%D7%A1%D7%99%D7%A8%D7%94 /blog-dira-mekablan 301
 /post/* /#blog 301
 /blog/* /#blog 301
