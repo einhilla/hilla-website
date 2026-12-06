@@ -1030,52 +1030,42 @@ html.a11y-no-motion .post-card__link .post-card__img { transform: none; }
     width: calc(402 * var(--u));
   }
 
-  /* Zoomed out from the Figma frame so more of the building shows */
+  /* Figma: 950×950 at (-242, 63); the drawing's frame matches the Figma image's,
+     whose extra street and tree fall outside the phone frame */
   .building {
-    left: calc(-160 * var(--u));
-    top: calc(150 * var(--u));
+    left: calc(-242 * var(--u));
+    top: calc(63 * var(--u));
     bottom: auto;
-    width: calc(680 * var(--u));
-    height: calc(681 * var(--u));
+    width: calc(950 * var(--u));
+    height: calc(950 * var(--u));
   }
 
-  /* About 15% larger than the Figma frame (491×655), still centred on the stage */
+  /* Figma: 491×655 at (-45, 230), 11 design px below the bottom edge */
   .hero__photo {
-    left: calc(-82 * var(--u));
+    left: calc(-45 * var(--u));
     bottom: calc(-11 * var(--u));
-    width: calc(565 * var(--u));
-    height: calc(754 * var(--u));
+    width: calc(491 * var(--u));
+    height: calc(655 * var(--u));
   }
 
+  /* Figma: 352 wide at (25, 119), centred */
   .hero__text {
-    left: var(--hero-gutter);
-    top: calc(150 * var(--u));
-  }
-
-  .hero__name {
-    margin-bottom: calc(-2.7 * var(--u));
-    font-size: max(calc(16.355 * var(--u) * var(--a11y-scale)), 0.9rem);
-  }
-
-  .hero__taglines { font-size: max(calc(34 * var(--u) * var(--a11y-scale)), 1.75rem); }
-}
-
-/* Phones and portrait tablets: larger hero text, centred over the photo */
-@media (max-width: 600px), (max-width: 1100px) and (max-aspect-ratio: 4/5) {
-  .hero__text {
-    right: var(--hero-gutter);
+    left: calc(25 * var(--u));
+    right: calc(25 * var(--u));
+    top: calc(119 * var(--u));
     text-align: center;
   }
 
-  /* Even line lengths, so no word is left alone on the last line */
-  .hero__tagline { text-wrap: balance; }
-
   .hero__name {
-    margin-bottom: calc(-2.7 * var(--u));
-    font-size: max(calc(19.2 * var(--u) * var(--a11y-scale)), 1.05rem);
+    margin: 0;
+    font-weight: 600;
+    font-size: max(calc(24 * var(--u) * var(--a11y-scale)), 1.25rem);
   }
 
-  .hero__taglines { font-size: max(calc(38 * var(--u) * var(--a11y-scale)), 2rem); }
+  .hero__taglines { font-size: max(calc(56 * var(--u) * var(--a11y-scale)), 2.25rem); }
+
+  /* Wraps as in Figma: נדל"ן והתחדשות / עירונית */
+  .hero__tagline-line { white-space: normal; }
 }
 
 @media (prefers-reduced-motion: reduce) {
