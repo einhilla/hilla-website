@@ -1,0 +1,9 @@
+# Old addresses from the previous (Wix) site, which Google still has indexed.
+# A permanent (301) redirect hands each one's search ranking to the new page.
+/תחומי-עיסוק /#services 301
+/copy-of-תחומי-עיסוק /#services 301
+/אודות /#about 301
+/מאמרים /#blog 301
+/post/תקנות-חדשות-דירה-מקבלן-הוכחת-השלמת-בניה-ומסירה /blog-dira-mekablan 301
+/post/* /#blog 301
+/blog/* /#blog 301

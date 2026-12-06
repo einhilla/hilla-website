@@ -33,9 +33,24 @@ Tick items off with `[x]` as they're done.
 - [ ] Confirm Clarity shows a recording within ~2 hours
 - [ ] Note: nothing loads on `localhost`, so test on the live domain only
 
+## Google search
+
+Already in the code: `robots.txt`, `sitemap.xml`, a canonical address on every page, business details for Google (home page), and `_redirects`, which sends the old Wix addresses Google has indexed (`/אודות`, `/תחומי-עיסוק`, `/מאמרים`, `/post/…`) to the new pages.
+
+- [ ] Go live: deploy, so www.ein-law.com serves this site instead of Wix (today it still serves the old Wix site)
+- [ ] Cloudflare → ein-law.com → Rules → Redirect Rules: add the "Redirect from root to WWW" template, so `ein-law.com` sends visitors (and Google) to `www.ein-law.com`
+- [ ] Check after going live: https://www.ein-law.com/robots.txt and /sitemap.xml open, and https://www.ein-law.com/אודות lands on the About section
+- [ ] Google Search Console (search.google.com/search-console): add a **Domain** property for `ein-law.com`; it verifies with a TXT record that Cloudflare can add for you
+- [ ] Search Console → Sitemaps: submit `https://www.ein-law.com/sitemap.xml`
+- [ ] Search Console → URL inspection: inspect `https://www.ein-law.com/` and click "Request indexing"
+- [ ] Google Business Profile (business.google.com): claim or update the listing with the same name, phone and address as the site; this drives the map results for "עורכת דין רמת השרון"
+- [ ] After 1–2 weeks: Search Console → Pages shows the new pages indexed, and searching `site:ein-law.com` lists them
+- [ ] Each new blog post: add it to `sitemap.xml`
+
 ## Also still open (found in the code)
 
 - [ ] Real WhatsApp number in the footer of every page — replace `972XXXXXXXXX`
 - [ ] Footer lead text is still a draft ("אולי משפט קצר בסגנון…")
-- [ ] Once the domain is known: add `og:url` and `og:image` (full `https://` URLs) to the blog pages
+- [x] Add `og:url` to the blog pages (done; the domain is www.ein-law.com)
+- [ ] Add `og:image` (full `https://` URL to a 1200×630 JPG) to the home page and blog pages
 - [ ] Optional: give each blog article its own photo (they share one stock photo for now)

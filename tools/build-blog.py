@@ -146,10 +146,12 @@ for f, slug in POSTS:
     page = re.sub(r'<meta name="description" content="[^"]*">', lambda m: f'<meta name="description" content="{attr(desc)}">', page, 1)
     page = re.sub(r'<meta property="og:title" content="[^"]*">', lambda m: f'<meta property="og:title" content="{attr(title)}">', page, 1)
     page = re.sub(r'<meta property="og:description" content="[^"]*">', lambda m: f'<meta property="og:description" content="{attr(desc)}">', page, 1)
+    page = re.sub(r'<link rel="canonical" href="[^"]*">', lambda m: f'<link rel="canonical" href="https://www.ein-law.com/{slug}">', page, 1)
+    page = re.sub(r'<meta property="og:url" content="[^"]*">', lambda m: f'<meta property="og:url" content="https://www.ein-law.com/{slug}">', page, 1)
     open(f"{site}/{slug}.html", "w", encoding="utf-8").write(page)
-    listing.append({"href": slug + ".html", "title": title})
+    listing.append({"href": slug, "title": title})
     cards += f'''          <li class="post-card">
-            <a class="post-card__link" href="{slug}.html">
+            <a class="post-card__link" href="{slug}">
               <span class="post-card__media"><img class="post-card__img" src="assets/blog/{img}-800.webp" width="{cw}" height="{ch}" alt="{attr(ALT[img])}" loading="lazy"><span class="post-card__badge">זמן קריאה: {mins} דקות</span></span>
               <span class="post-card__title">{esc(title)}</span>
             </a>

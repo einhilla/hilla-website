@@ -1,5 +1,5 @@
 // Cookie notice: a small, non-blocking card that tells visitors the site uses
-// analytics cookies and links to privacy.html. Israeli law needs disclosure, not
+// analytics cookies and links to the privacy page. Israeli law needs disclosure, not
 // opt-in consent, so there's only a "got it" button. Dismissal is remembered in
 // localStorage; if storage is blocked the card simply shows again next visit.
 (function () {
@@ -11,7 +11,7 @@
   box.setAttribute('aria-label', 'הודעה על שימוש בעוגיות');
   box.innerHTML =
     '<p class="cookie-notice__text">האתר משתמש בעוגיות (Cookies) לניתוח שימוש, כדי לשפר את חוויית הגלישה. ' +
-    '<a href="privacy.html">למדיניות הפרטיות</a></p>' +
+    '<a href="privacy">למדיניות הפרטיות</a></p>' +
     '<button type="button" class="cookie-notice__ok">הבנתי</button>';
 
   // Right after the skip link, so keyboard and screen-reader users meet it early

@@ -1,0 +1,5 @@
+# Everything on the site may be crawled and shown in search results.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.ein-law.com/sitemap.xml
