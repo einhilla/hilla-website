@@ -35,6 +35,8 @@ Tick items off with `[x]` as they're done.
 - [x] Deployed 7 Dec 2026: the live home page sends data to GA (`G-LCBD4Y9CGC`) and Clarity (`znc8n2r3rm`), checked in a browser
 - [ ] Confirm the visit shows up in GA → Reports → Realtime
 - [ ] Confirm Clarity shows a recording within ~2 hours
+- [x] Contact clicks tracked: `analytics.js` sends `whatsapp_click`, `phone_click` and `email_click` (with `link_location`: header, footer…) to GA and Clarity; checked live 7 Dec 2026
+- [ ] Mark them as conversions: GA → Admin → Events (they show up a day after the first click) → turn on "Mark as key event" for each of the three
 - [ ] Note: Clarity doesn't load on `localhost`, so test it on the live domain. The Google tag does load locally
 
 ## Google search
