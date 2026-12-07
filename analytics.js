@@ -4,7 +4,7 @@
    What these tools collect is described in privacy.html — keep it in sync. */
 (function () {
   var GA_ID = "";        // e.g. "G-XXXXXXXXXX" (GA → Admin → Data streams)
-  var CLARITY_ID = "";   // e.g. "abcd1234ef" (Clarity → Settings → Overview)
+  var CLARITY_ID = "znc8n2r3rm";   // Clarity → Settings → Overview
 
   var host = location.hostname;
   if (!host || host === "localhost" || host === "127.0.0.1" || /\.local(host)?$/.test(host)) return;

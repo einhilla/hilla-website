@@ -27,7 +27,7 @@ Tick items off with `[x]` as they're done.
 - [ ] Create a GA4 property and web data stream for the live domain
 - [ ] Paste the Measurement ID (`G-XXXXXXXXXX`) into `GA_ID`
 - [ ] Create a Clarity project for the live domain
-- [ ] Paste the Project ID into `CLARITY_ID`
+- [x] Paste the Project ID into `CLARITY_ID` (`znc8n2r3rm`, added 7 Dec 2026)
 - [ ] In Clarity → Settings → Masking, set masking to **Strict** (the privacy page promises typed text isn't saved)
 - [ ] After deploying, open the live site and confirm a visit shows up in GA → Reports → Realtime
 - [ ] Confirm Clarity shows a recording within ~2 hours
