@@ -25,15 +25,14 @@ Tick items off with `[x]` as they're done.
 ## Connect analytics — `analytics.js` and the page heads
 
 - [x] Add the Tag Manager snippet (`GTM-56ZD2X34`) to the `<head>` of every page, as Google supplies it (7 Dec 2026). It's not in `analytics.js`, so it also loads on `localhost`. `tools/build-blog.py` copies it from `blog-dira-mekablan.html`, so keep it there
-- [ ] Create a GA4 property and web data stream for the live domain
-- [ ] In Tag Manager, add a **Google tag** with the GA4 Measurement ID (`G-XXXXXXXXXX`), trigger **All Pages**, then **Submit → Publish** the container (nothing reaches GA until it's published)
-- [ ] Don't add Clarity as a tag in Tag Manager: `analytics.js` already loads it
+- [x] GA4 property and web data stream exist: account "Hillae", property "ein-law" (566284244), stream "Ein-law" for https://ein-law.com, Measurement ID `G-LCBD4Y9CGC`. `GTM-56ZD2X34` is that stream's own Google tag (GA → Admin → Data streams → Ein-law → View tag instructions), so the snippet already sends data to GA. There's nothing to add or publish in Tag Manager
+- [ ] Don't also add Clarity as a tag in that Google tag: `analytics.js` already loads it
 - [x] Create a Clarity project for the live domain
 - [x] Paste the Project ID into `CLARITY_ID` (`znc8n2r3rm`, added 7 Dec 2026)
 - [ ] In Clarity → Settings → Masking, set masking to **Strict** (the privacy page promises typed text isn't saved)
 - [ ] After deploying, open the live site and confirm a visit shows up in GA → Reports → Realtime
 - [ ] Confirm Clarity shows a recording within ~2 hours
-- [ ] Note: Clarity doesn't load on `localhost`, so test it on the live domain. Tag Manager does load locally, and its Preview mode works there too
+- [ ] Note: Clarity doesn't load on `localhost`, so test it on the live domain. The Google tag does load locally
 
 ## Google search
 

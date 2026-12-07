@@ -1,9 +1,10 @@
 /* Microsoft Clarity.
    Nothing loads while the ID is empty, or when the site runs locally, so
    testing doesn't pollute the stats.
-   Google Tag Manager (which carries Google Analytics) is NOT here: its snippet
-   sits in each page's <head>, as Google supplies it (GTM-56ZD2X34). It loads
-   on localhost too. Don't also add Clarity in GTM: twice would double-count.
+   Google Analytics is NOT here: its Google tag (GTM-56ZD2X34, which is GA4
+   stream G-LCBD4Y9CGC) sits in each page's <head>, as Google supplies it. It
+   loads on localhost too. Don't also add Clarity to that tag: twice would
+   double-count.
    What these tools collect is described in privacy.html — keep it in sync. */
 (function () {
   var CLARITY_ID = "znc8n2r3rm";   // Clarity → Settings → Overview
