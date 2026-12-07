@@ -125,7 +125,15 @@ html.a11y-no-motion { scroll-behavior: auto; }
   text-decoration: none;
 }
 
-.site-header__link:hover { color: var(--ink); }
+/* Underline on hover, and on keyboard focus so keyboard users get the same cue */
+.site-header__link:hover,
+.site-header__link:focus-visible {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: #004b54;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
 
 /* Contact pill, three sizes on a 4px grid. In every size: height = line-height +
    2 × vertical padding, icon = line-height (28px in L), the icon side (right, RTL start)
