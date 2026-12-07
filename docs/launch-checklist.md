@@ -1,5 +1,7 @@
 # Launch checklist
 
+**How the site goes live:** pushing to GitHub does NOT update ein-law.com. The live site is the `hilla-website` Worker in the contact@danka.co.il Cloudflare account, and only `npx wrangler deploy` (signed in to that account) updates it. Deploy a clean copy of `main` (`git archive`) so untracked files in the folder aren't published. There's also a GitHub-connected `hilla-website` Worker in Hilla's account (Einhilla@gmail.com): it doesn't serve the domain, so its builds always show as "failed".
+
 Tick items off with `[x]` as they're done.
 
 ## Privacy page — `privacy.html`
@@ -30,7 +32,8 @@ Tick items off with `[x]` as they're done.
 - [x] Create a Clarity project for the live domain
 - [x] Paste the Project ID into `CLARITY_ID` (`znc8n2r3rm`, added 7 Dec 2026)
 - [x] Clarity masking: the default (Balanced) is enough. The privacy page promises typed text isn't saved, Clarity masks input fields by default, and the site has no form fields anyway (checked 7 Dec 2026). If a contact form is ever added, set Clarity → Settings → Masking to **Strict** (needs admin access to the Clarity project)
-- [ ] After deploying, open the live site and confirm a visit shows up in GA → Reports → Realtime
+- [x] Deployed 7 Dec 2026: the live home page sends data to GA (`G-LCBD4Y9CGC`) and Clarity (`znc8n2r3rm`), checked in a browser
+- [ ] Confirm the visit shows up in GA → Reports → Realtime
 - [ ] Confirm Clarity shows a recording within ~2 hours
 - [ ] Note: Clarity doesn't load on `localhost`, so test it on the live domain. The Google tag does load locally
 
