@@ -38,7 +38,7 @@ Tick items off with `[x]` as they're done.
 
 Already in the code: `robots.txt`, `sitemap.xml`, `llms.txt` (a plain summary for AI assistants), a canonical address, link-preview image and structured data on every page (business, Hilla, each article and its FAQ; written by `tools/seo.py`), and `worker.js`, which sends the old Wix addresses Google has indexed (`/אודות`, `/תחומי-עיסוק`, `/מאמרים`, `/post/…`) to the new pages.
 
-- [ ] Go live: deploy, so www.ein-law.com serves this site instead of Wix (today it still serves the old Wix site)
+- [x] Go live: www.ein-law.com and ein-law.com serve this site (checked 7 Dec 2026)
 - [ ] Cloudflare → ein-law.com → Rules → Redirect Rules: add the "Redirect from root to WWW" template, so `ein-law.com` sends visitors (and Google) to `www.ein-law.com`
 - [ ] Check after going live: https://www.ein-law.com/robots.txt and /sitemap.xml open, and https://www.ein-law.com/אודות lands on the About section
 - [ ] Google Search Console (search.google.com/search-console): add a **Domain** property for `ein-law.com`; it verifies with a TXT record that Cloudflare can add for you
