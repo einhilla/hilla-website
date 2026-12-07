@@ -1,0 +1,47 @@
+# How long browsers keep files before checking for a new copy (Cloudflare reads this file;
+# it isn't served). Pages themselves (.html) aren't listed: they are always checked, so
+# edits show up straight away.
+#
+# A file that is changed but keeps its name only reaches returning visitors once its time
+# here runs out. So when you edit styles.css or a .js file, bump its ?v= in the pages, as
+# the site already does. A changed image is safest under a new file name.
+
+# Images and icons: a week.
+/assets/*
+  Cache-Control: public, max-age=604800
+
+# Fonts never change: keep them for a year. Fonts also match /assets/* above, and Cloudflare
+# joins two matching values, so "! Cache-Control" first removes the week (order matters).
+/assets/fonts/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+/favicon.svg
+  Cache-Control: public, max-age=604800
+/apple-touch-icon.png
+  Cache-Control: public, max-age=604800
+
+# Styles and scripts: a day (they carry ?v= in the pages, so a bump loads the new copy at once).
+/styles.css
+  Cache-Control: public, max-age=86400
+/a11y-toolbar.js
+  Cache-Control: public, max-age=86400
+/analytics.js
+  Cache-Control: public, max-age=86400
+/blog-posts.js
+  Cache-Control: public, max-age=86400
+/carousel.js
+  Cache-Control: public, max-age=86400
+/cookie-notice.js
+  Cache-Control: public, max-age=86400
+/faq.js
+  Cache-Control: public, max-age=86400
+/hero.js
+  Cache-Control: public, max-age=86400
+/reveal.js
+  Cache-Control: public, max-age=86400
+/services.js
+  Cache-Control: public, max-age=86400
+/share.js
+  Cache-Control: public, max-age=86400
+/years.js
+  Cache-Control: public, max-age=86400
