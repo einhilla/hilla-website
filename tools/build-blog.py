@@ -18,7 +18,8 @@ POSTS = [  # (export file, page slug)
     ("a8.html", "blog-gishur"),
 ]
 # Each post's photo (from Figma "Desktop - 7", cropped to the card framing):
-# assets/blog/<name>-1600.webp for the article, <name>-800.webp for the home card.
+# assets/blog/<name>-1600.webp for the article, <name>-800.webp for the home card,
+# and <name>-600.webp (600px wide, cwebp -q 80) for the card on phones.
 # (large width, height), (card width, height)
 IMG = {
     "blog-dira-mekablan": ((1600, 1063), (800, 532)),
@@ -149,7 +150,7 @@ for f, slug in POSTS:
     listing.append({"href": slug, "title": title})
     cards += f'''          <li class="post-card">
             <a class="post-card__link" href="{slug}">
-              <span class="post-card__media"><img class="post-card__img" src="assets/blog/{img}-800.webp" width="{cw}" height="{ch}" alt="{attr(ALT[img])}" loading="lazy"><span class="post-card__badge">זמן קריאה: {mins} דקות</span></span>
+              <span class="post-card__media"><img class="post-card__img" src="assets/blog/{img}-800.webp" srcset="assets/blog/{img}-600.webp 600w, assets/blog/{img}-800.webp 800w" sizes="(max-width: 600px) 82vw, (max-width: 860px) 60vw, 600px" width="{cw}" height="{ch}" alt="{attr(ALT[img])}" loading="lazy"><span class="post-card__badge">זמן קריאה: {mins} דקות</span></span>
               <span class="post-card__title">{esc(title)}</span>
             </a>
           </li>

@@ -115,3 +115,13 @@
 
   update();
 })();
+
+// The building photo behind the windows is below the first screen: fetch it once the
+// page has loaded, so it doesn't slow down the hero on a phone connection.
+(function () {
+  const img = document.querySelector('.services__building image[data-href]');
+  if (!img) return;
+  const show = () => img.setAttribute('href', img.dataset.href);
+  if (document.readyState === 'complete') show();
+  else addEventListener('load', show, { once: true });
+})();

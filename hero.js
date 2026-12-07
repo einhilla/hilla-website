@@ -6,10 +6,13 @@
 // The drawing's lines (about 390 KB) aren't in index.html, so search engines and AI tools
 // reach the page's text at once. They're loaded here from assets/building.svg into the
 // empty <svg class="building"> frame, which already holds the drawing's place in the layout.
+//
+// The file is fetched only once her photo is on screen, so on a slow phone connection
+// the photo and the text don't share the network with the drawing.
 (function () {
   const frame = document.querySelector('#hero svg.building');
   if (!frame || !frame.dataset.src) return;
-  fetch(frame.dataset.src)
+  const load = () => fetch(frame.dataset.src)
     .then((res) => (res.ok ? res.text() : Promise.reject(new Error(res.status))))
     .then((text) => {
       const art = new DOMParser().parseFromString(text, 'image/svg+xml').documentElement;
@@ -18,6 +21,14 @@
     })
     // Decorative: if it can't load, the hero simply shows without it
     .catch(() => {});
+  // Two frames after the photo arrives: it has been painted by then
+  const afterPaint = () => requestAnimationFrame(() => requestAnimationFrame(load));
+  const photo = document.querySelector('#hero .hero__photo');
+  if (!photo || photo.complete) afterPaint();
+  else {
+    photo.addEventListener('load', afterPaint, { once: true });
+    photo.addEventListener('error', afterPaint, { once: true });
+  }
 })();
 
 function drawBuilding() {
@@ -156,5 +167,6 @@ function drawBuilding() {
   };
   window.addEventListener('scroll', update, { passive: true });
   window.addEventListener('resize', update);
-  update();
+  // First check on the next frame, once the page is laid out, not mid-load
+  requestAnimationFrame(update);
 })();

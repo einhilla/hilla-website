@@ -272,7 +272,8 @@
             <g class="services__window" data-light="1"><rect x="338" y="522" width="66" height="74"/><rect x="410" y="522" width="63" height="74"/></g>
             <g class="services__window" data-light="3"><rect x="551" y="522" width="64" height="74"/><rect x="621" y="522" width="65" height="74"/></g>
             <g class="services__window" data-light="5"><rect x="338" y="341" width="66" height="78"/><rect x="410" y="341" width="63" height="78"/></g>
-            <image href="assets/building-front.webp" width="1024" height="768"/>
+            <!-- services.js sets href once the page has loaded: the building is below the first screen -->
+            <image data-href="assets/building-front.webp" width="1024" height="768"/>
           </svg>
         </div>
       </div>
@@ -564,49 +565,49 @@
         <ul class="carousel__track carousel__track--blog" tabindex="0" aria-label="כתבות מהבלוג – ניתן לגלול עם מקשי החצים">
           <li class="post-card">
             <a class="post-card__link" href="blog-dira-mekablan">
-              <span class="post-card__media"><img class="post-card__img" src="assets/blog/dira-mekablan-800.webp" width="800" height="532" alt="דירה חדשה וריקה עם חלונות גדולים ומטבח לבן" loading="lazy"><span class="post-card__badge">זמן קריאה: 3 דקות</span></span>
+              <span class="post-card__media"><img class="post-card__img" src="assets/blog/dira-mekablan-800.webp" srcset="assets/blog/dira-mekablan-600.webp 600w, assets/blog/dira-mekablan-800.webp 800w" sizes="(max-width: 600px) 82vw, (max-width: 860px) 60vw, 600px" width="800" height="532" alt="דירה חדשה וריקה עם חלונות גדולים ומטבח לבן" loading="lazy"><span class="post-card__badge">זמן קריאה: 3 דקות</span></span>
               <span class="post-card__title">קונים דירה מקבלן? 5 סעיפים קריטיים שחייבים לבדוק לפני שחותמים</span>
             </a>
           </li>
           <li class="post-card">
             <a class="post-card__link" href="blog-mechira-verechisha-bemakbil">
-              <span class="post-card__media"><img class="post-card__img" src="assets/blog/mechira-verechisha-bemakbil-800.webp" width="800" height="606" alt="בניין מגורים מודרני עם מרפסות זכוכית" loading="lazy"><span class="post-card__badge">זמן קריאה: 3 דקות</span></span>
+              <span class="post-card__media"><img class="post-card__img" src="assets/blog/mechira-verechisha-bemakbil-800.webp" srcset="assets/blog/mechira-verechisha-bemakbil-600.webp 600w, assets/blog/mechira-verechisha-bemakbil-800.webp 800w" sizes="(max-width: 600px) 82vw, (max-width: 860px) 60vw, 600px" width="800" height="606" alt="בניין מגורים מודרני עם מרפסות זכוכית" loading="lazy"><span class="post-card__badge">זמן קריאה: 3 דקות</span></span>
               <span class="post-card__title">מוכרים וקונים דירה במקביל: איך מתאמים לוחות זמנים ותשלומים בלי ליפול בין הכיסאות?</span>
             </a>
           </li>
           <li class="post-card">
             <a class="post-card__link" href="blog-michraz-yazamim">
-              <span class="post-card__media"><img class="post-card__img" src="assets/blog/michraz-yazamim-800.webp" width="800" height="516" alt="פיגומים על חזית בניין בשיפוץ" loading="lazy"><span class="post-card__badge">זמן קריאה: 3 דקות</span></span>
+              <span class="post-card__media"><img class="post-card__img" src="assets/blog/michraz-yazamim-800.webp" srcset="assets/blog/michraz-yazamim-600.webp 600w, assets/blog/michraz-yazamim-800.webp 800w" sizes="(max-width: 600px) 82vw, (max-width: 860px) 60vw, 600px" width="800" height="516" alt="פיגומים על חזית בניין בשיפוץ" loading="lazy"><span class="post-card__badge">זמן קריאה: 3 דקות</span></span>
               <span class="post-card__title">התחדשות עירונית בבניין: איך יוצאים למכרז יזמים נכון – שלב אחר שלב לפני שחותמים על כלום</span>
             </a>
           </li>
           <li class="post-card">
             <a class="post-card__link" href="blog-haskamot-dayarim">
-              <span class="post-card__media"><img class="post-card__img" src="assets/blog/haskamot-dayarim-800.webp" width="800" height="534" alt="לחיצת יד מעל תוכניות בנייה, ליד אנשים עם אפוד וקסדה של אתר בנייה" loading="lazy"><span class="post-card__badge">זמן קריאה: 2 דקות</span></span>
+              <span class="post-card__media"><img class="post-card__img" src="assets/blog/haskamot-dayarim-800.webp" srcset="assets/blog/haskamot-dayarim-600.webp 600w, assets/blog/haskamot-dayarim-800.webp 800w" sizes="(max-width: 600px) 82vw, (max-width: 860px) 60vw, 600px" width="800" height="534" alt="לחיצת יד מעל תוכניות בנייה, ליד אנשים עם אפוד וקסדה של אתר בנייה" loading="lazy"><span class="post-card__badge">זמן קריאה: 2 דקות</span></span>
               <span class="post-card__title">מתארגנים להתחדשות עירונית בבניין: איך מגיעים להסכמות בין הדיירים ובוחרים יזם בלי מלחמות שכנים?</span>
             </a>
           </li>
           <li class="post-card">
             <a class="post-card__link" href="blog-acharei-tama-38">
-              <span class="post-card__media"><img class="post-card__img" src="assets/blog/acharei-tama-38-800.webp" width="800" height="606" alt="בניין מגורים ישן עם מרפסות ותריסים" loading="lazy"><span class="post-card__badge">זמן קריאה: 3 דקות</span></span>
+              <span class="post-card__media"><img class="post-card__img" src="assets/blog/acharei-tama-38-800.webp" srcset="assets/blog/acharei-tama-38-600.webp 600w, assets/blog/acharei-tama-38-800.webp 800w" sizes="(max-width: 600px) 82vw, (max-width: 860px) 60vw, 600px" width="800" height="606" alt="בניין מגורים ישן עם מרפסות ותריסים" loading="lazy"><span class="post-card__badge">זמן קריאה: 3 דקות</span></span>
               <span class="post-card__title">אחרי ביטול תמ"א 38: איך מקדמים היום התחדשות עירונית בבניין או במתחם בצורה בטוחה?</span>
             </a>
           </li>
           <li class="post-card">
             <a class="post-card__link" href="blog-schirut-iskit">
-              <span class="post-card__media"><img class="post-card__img" src="assets/blog/schirut-iskit-800.webp" width="800" height="605" alt="כניסה מזכוכית לשטח מסחרי בקומת הקרקע של בניין משרדים" loading="lazy"><span class="post-card__badge">זמן קריאה: 3 דקות</span></span>
+              <span class="post-card__media"><img class="post-card__img" src="assets/blog/schirut-iskit-800.webp" srcset="assets/blog/schirut-iskit-600.webp 600w, assets/blog/schirut-iskit-800.webp 800w" sizes="(max-width: 600px) 82vw, (max-width: 860px) 60vw, 600px" width="800" height="605" alt="כניסה מזכוכית לשטח מסחרי בקומת הקרקע של בניין משרדים" loading="lazy"><span class="post-card__badge">זמן קריאה: 3 דקות</span></span>
               <span class="post-card__title">חוזה שכירות עסקית: למה הוא שונה לגמרי משכירות דירה – ומה חייבים לעגן בו מראש?</span>
             </a>
           </li>
           <li class="post-card">
             <a class="post-card__link" href="blog-rishum-bait-meshutaf">
-              <span class="post-card__media"><img class="post-card__img" src="assets/blog/rishum-bait-meshutaf-800.webp" width="800" height="534" alt="יד מחזיקה צרור מפתחות עם מחזיק בצורת בית" loading="lazy"><span class="post-card__badge">זמן קריאה: 3 דקות</span></span>
+              <span class="post-card__media"><img class="post-card__img" src="assets/blog/rishum-bait-meshutaf-800.webp" srcset="assets/blog/rishum-bait-meshutaf-600.webp 600w, assets/blog/rishum-bait-meshutaf-800.webp 800w" sizes="(max-width: 600px) 82vw, (max-width: 860px) 60vw, 600px" width="800" height="534" alt="יד מחזיקה צרור מפתחות עם מחזיק בצורת בית" loading="lazy"><span class="post-card__badge">זמן קריאה: 3 דקות</span></span>
               <span class="post-card__title">למה רישום בית משותף או פרצלציה זה לא רק "בירוקרטיה בסוף" – ואיך זה משפיע על שווי הנכס?</span>
             </a>
           </li>
           <li class="post-card">
             <a class="post-card__link" href="blog-gishur">
-              <span class="post-card__media"><img class="post-card__img" src="assets/blog/gishur-800.webp" width="800" height="534" alt="שני אנשים עוברים יחד על מסמכים ליד שולחן" loading="lazy"><span class="post-card__badge">זמן קריאה: 3 דקות</span></span>
+              <span class="post-card__media"><img class="post-card__img" src="assets/blog/gishur-800.webp" srcset="assets/blog/gishur-600.webp 600w, assets/blog/gishur-800.webp 800w" sizes="(max-width: 600px) 82vw, (max-width: 860px) 60vw, 600px" width="800" height="534" alt="שני אנשים עוברים יחד על מסמכים ליד שולחן" loading="lazy"><span class="post-card__badge">זמן קריאה: 3 דקות</span></span>
               <span class="post-card__title">סכסוך נדל"ני או עסקי: מתי גישור חוסך שנים של בתי משפט – ואיך נראה תהליך שמגיע להסכמה?</span>
             </a>
           </li>
@@ -620,7 +621,7 @@
     <section class="section" id="about" data-reveal>
       <h2 class="section__title">אודות</h2>
       <div class="about">
-        <img class="about__photo" src="assets/about.webp" srcset="assets/about-440.webp 440w, assets/about.webp 880w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1100px) calc(50vw - 60px), 438px" width="880" height="880" alt="הלה איינהורן" loading="lazy">
+        <img class="about__photo" src="assets/about.webp" srcset="assets/about-440.webp 440w, assets/about-720.webp 720w, assets/about.webp 880w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1100px) calc(50vw - 60px), 438px" width="880" height="880" alt="הלה איינהורן" loading="lazy">
         <div class="about__body">
           <p class="about__text">נעים מאוד, אני הלה איינהורן, עורכת דין ומגשרת מרמת השרון, עם מומחיות בניהול משא ומתן ויישוב סכסוכים. מעניקה ליווי משפטי בעסקאות מקרקעין והתחדשות עירונית באזור השרון, המרכז וברחבי הארץ.</p>
           <p class="about__text">עולם הנדל"ן והמשפט מלווה לרוב בהתלבטויות ובמונחים מורכבים, והמטרה שלי היא לייצר עבורך תהליך ברור, נגיש ובטוח.</p>
@@ -682,9 +683,9 @@
     </div>
   </footer>
 
-  <script src="hero.js?v=svgfile1"></script>
+  <script src="hero.js?v=paint1"></script>
   <script src="carousel.js?v=turq1"></script>
-  <script src="services.js?v=hover3"></script>
+  <script src="services.js?v=lazy1"></script>
   <script src="a11y-toolbar.js?v=turq1"></script>
   <script src="cookie-notice.js?v=2"></script>
   <script src="years.js?v=2"></script>
