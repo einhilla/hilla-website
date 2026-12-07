@@ -105,11 +105,11 @@ html.a11y-no-motion { scroll-behavior: auto; }
   text-decoration: none;
 }
 
-/* The logo carries a second line, so it stands taller than the contact button */
+/* The logo carries a second line; 40.5px is 85% × 85% of the 56px design */
 .site-header__logo-img {
   display: block;
   width: auto;
-  height: 47.6px; /* 85% of the 56px design */
+  height: 40.46px;
 }
 
 .site-header__nav {
@@ -947,7 +947,7 @@ html.a11y-no-motion .post-card__link .post-card__img { transform: none; }
   .site-header { padding: 16px; }
   .hero__frame { --hero-gutter: 16px; }
   .site-header__nav { display: none; }
-  .site-header__logo-img { height: 37.4px; } /* 85% of 44px */
+  .site-header__logo-img { height: 31.79px; } /* 85% × 85% of 44px */
   /* S: header pill on phones */
   .site-header .cta {
     --cta-font: 1rem;
