@@ -1,4 +1,5 @@
 <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<style>@media (prefers-color-scheme: dark) { [fill="#004B54"] { fill: #DDE7E8; } [stroke="#004B54"] { stroke: #DDE7E8; } }</style>
 <use xlink:href="#stroke0_130_3332" fill="#004B54"/>
 <mask id="stroke1_130_3332" maskUnits="userSpaceOnUse" x="1.57715" y="0" width="14" height="16" fill="black">
 <rect fill="white" x="1.57715" width="14" height="16"/>

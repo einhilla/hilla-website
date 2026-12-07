@@ -109,7 +109,7 @@ html.a11y-no-motion { scroll-behavior: auto; }
 .site-header__logo-img {
   display: block;
   width: auto;
-  height: 56px;
+  height: 47.6px; /* 85% of the 56px design */
 }
 
 .site-header__nav {
@@ -945,7 +945,7 @@ html.a11y-no-motion .post-card__link .post-card__img { transform: none; }
   .site-header { padding: 16px; }
   .hero__frame { --hero-gutter: 16px; }
   .site-header__nav { display: none; }
-  .site-header__logo-img { height: 44px; }
+  .site-header__logo-img { height: 37.4px; } /* 85% of 44px */
   /* S: header pill on phones */
   .site-header .cta {
     --cta-font: 1rem;
