@@ -29,7 +29,7 @@ Tick items off with `[x]` as they're done.
 - [ ] Don't also add Clarity as a tag in that Google tag: `analytics.js` already loads it
 - [x] Create a Clarity project for the live domain
 - [x] Paste the Project ID into `CLARITY_ID` (`znc8n2r3rm`, added 7 Dec 2026)
-- [ ] In Clarity → Settings → Masking, set masking to **Strict** (the privacy page promises typed text isn't saved)
+- [x] Clarity masking: the default (Balanced) is enough. The privacy page promises typed text isn't saved, Clarity masks input fields by default, and the site has no form fields anyway (checked 7 Dec 2026). If a contact form is ever added, set Clarity → Settings → Masking to **Strict** (needs admin access to the Clarity project)
 - [ ] After deploying, open the live site and confirm a visit shows up in GA → Reports → Realtime
 - [ ] Confirm Clarity shows a recording within ~2 hours
 - [ ] Note: Clarity doesn't load on `localhost`, so test it on the live domain. The Google tag does load locally
