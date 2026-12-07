@@ -131,6 +131,8 @@
   <!-- seo:end -->
   <link rel="preload" href="assets/fonts/assistant-hebrew.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/assistant-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- The hero photo is the largest thing on screen: fetch it now, before the long hero drawing below is read -->
+  <link rel="preload" href="assets/hilla.webp" as="image" fetchpriority="high">
   <link rel="stylesheet" href="styles.css?v=navhover3">
   <script>var c=document.documentElement.classList;try{var a=JSON.parse(localStorage.getItem("a11y")||"{}");(a.flags||[]).forEach(function(f){c.add("a11y-"+f)});if(a.text>0)c.add("a11y-text-"+a.text)}catch(e){}if(!c.contains("a11y-no-motion")&&"IntersectionObserver"in window&&!navigator.webdriver&&!/bot|crawl|spider|slurp|headless|lighthouse|preview/i.test(navigator.userAgent)&&matchMedia("(prefers-reduced-motion: no-preference)").matches){c.add("js-reveal");addEventListener("load",function(){if(!window.revealReady)c.remove("js-reveal")})}</script>
   <script src="analytics.js" defer></script>
@@ -338,7 +340,7 @@
             </div>
             <footer class="review-card__author">
               <div class="review-card__person">
-                <img class="review-card__avatar" src="assets/reviews/shahar-gross.png" width="48" height="48" alt="" loading="lazy">
+                <img class="review-card__avatar" src="assets/reviews/shahar-gross.webp" width="48" height="48" alt="" loading="lazy">
                 <div class="review-card__name">
                   <p>שחר גרוס</p>
                   <p class="review-card__meta">2025</p>
@@ -354,7 +356,7 @@
             </div>
             <footer class="review-card__author">
               <div class="review-card__person">
-                <img class="review-card__avatar" src="assets/reviews/shira-hertzanu.png" width="48" height="48" alt="" loading="lazy">
+                <img class="review-card__avatar" src="assets/reviews/shira-hertzanu.webp" width="48" height="48" alt="" loading="lazy">
                 <div class="review-card__name">
                   <p lang="en">Shira Hertzanu</p>
                   <p class="review-card__meta">2026</p>
@@ -370,7 +372,7 @@
             </div>
             <footer class="review-card__author">
               <div class="review-card__person">
-                <img class="review-card__avatar" src="assets/reviews/helena-gran.png" width="48" height="48" alt="" loading="lazy">
+                <img class="review-card__avatar" src="assets/reviews/helena-gran.webp" width="48" height="48" alt="" loading="lazy">
                 <div class="review-card__name">
                   <p lang="en">Helena Gran</p>
                   <p class="review-card__meta">2023</p>
@@ -386,7 +388,7 @@
             </div>
             <footer class="review-card__author">
               <div class="review-card__person">
-                <img class="review-card__avatar" src="assets/reviews/chen-zevulun.png" width="48" height="48" alt="" loading="lazy">
+                <img class="review-card__avatar" src="assets/reviews/chen-zevulun.webp" width="48" height="48" alt="" loading="lazy">
                 <div class="review-card__name">
                   <p>חן זבולון</p>
                   <p class="review-card__meta">2022</p>
@@ -402,7 +404,7 @@
             </div>
             <footer class="review-card__author">
               <div class="review-card__person">
-                <img class="review-card__avatar" src="assets/reviews/einat-mizrachi.png" width="48" height="48" alt="" loading="lazy">
+                <img class="review-card__avatar" src="assets/reviews/einat-mizrachi.webp" width="48" height="48" alt="" loading="lazy">
                 <div class="review-card__name">
                   <p lang="en">Einat Mizrachi</p>
                   <p class="review-card__meta">2022</p>
@@ -418,7 +420,7 @@
             </div>
             <footer class="review-card__author">
               <div class="review-card__person">
-                <img class="review-card__avatar" src="assets/reviews/natalia-shestaev.png" width="48" height="48" alt="" loading="lazy">
+                <img class="review-card__avatar" src="assets/reviews/natalia-shestaev.webp" width="48" height="48" alt="" loading="lazy">
                 <div class="review-card__name">
                   <p lang="en">Natalia Shestaev</p>
                   <p class="review-card__meta">2022</p>
@@ -434,7 +436,7 @@
             </div>
             <footer class="review-card__author">
               <div class="review-card__person">
-                <img class="review-card__avatar" src="assets/reviews/ess-haich.png" width="48" height="48" alt="" loading="lazy">
+                <img class="review-card__avatar" src="assets/reviews/ess-haich.webp" width="48" height="48" alt="" loading="lazy">
                 <div class="review-card__name">
                   <p lang="en">Ess “S.w.H” Haich</p>
                   <p class="review-card__meta">2023</p>
@@ -450,7 +452,7 @@
             </div>
             <footer class="review-card__author">
               <div class="review-card__person">
-                <img class="review-card__avatar" src="assets/reviews/alin-greenberg.png" width="48" height="48" alt="" loading="lazy">
+                <img class="review-card__avatar" src="assets/reviews/alin-greenberg.webp" width="48" height="48" alt="" loading="lazy">
                 <div class="review-card__name">
                   <p>אלין גרינברג</p>
                   <p class="review-card__meta">2023</p>
@@ -466,7 +468,7 @@
             </div>
             <footer class="review-card__author">
               <div class="review-card__person">
-                <img class="review-card__avatar" src="assets/reviews/eti-yaakov.png" width="48" height="48" alt="" loading="lazy">
+                <img class="review-card__avatar" src="assets/reviews/eti-yaakov.webp" width="48" height="48" alt="" loading="lazy">
                 <div class="review-card__name">
                   <p>אתי יעקב</p>
                   <p class="review-card__meta">2022</p>
@@ -482,7 +484,7 @@
             </div>
             <footer class="review-card__author">
               <div class="review-card__person">
-                <img class="review-card__avatar" src="assets/reviews/dedi-buzaglo.png" width="48" height="48" alt="" loading="lazy">
+                <img class="review-card__avatar" src="assets/reviews/dedi-buzaglo.webp" width="48" height="48" alt="" loading="lazy">
                 <div class="review-card__name">
                   <p lang="en">dedi buzaglo</p>
                   <p class="review-card__meta">2022</p>
@@ -498,7 +500,7 @@
             </div>
             <footer class="review-card__author">
               <div class="review-card__person">
-                <img class="review-card__avatar" src="assets/reviews/liat-grabovsky.png" width="48" height="48" alt="" loading="lazy">
+                <img class="review-card__avatar" src="assets/reviews/liat-grabovsky.webp" width="48" height="48" alt="" loading="lazy">
                 <div class="review-card__name">
                   <p>ליאת גרבובסקי</p>
                   <p class="review-card__meta">2022</p>
@@ -514,7 +516,7 @@
             </div>
             <footer class="review-card__author">
               <div class="review-card__person">
-                <img class="review-card__avatar" src="assets/reviews/yossi-slutzker.png" width="48" height="48" alt="" loading="lazy">
+                <img class="review-card__avatar" src="assets/reviews/yossi-slutzker.webp" width="48" height="48" alt="" loading="lazy">
                 <div class="review-card__name">
                   <p>יוסי סלוצקר</p>
                   <p class="review-card__meta">2022</p>
@@ -530,7 +532,7 @@
             </div>
             <footer class="review-card__author">
               <div class="review-card__person">
-                <img class="review-card__avatar" src="assets/reviews/ofira-sharon.png" width="48" height="48" alt="" loading="lazy">
+                <img class="review-card__avatar" src="assets/reviews/ofira-sharon.webp" width="48" height="48" alt="" loading="lazy">
                 <div class="review-card__name">
                   <p lang="en">ofira sharon</p>
                   <p class="review-card__meta">2022</p>
@@ -611,7 +613,7 @@
     <section class="section" id="about" data-reveal>
       <h2 class="section__title">אודות</h2>
       <div class="about">
-        <img class="about__photo" src="assets/about.webp" srcset="assets/about-440.webp 440w, assets/about.webp 880w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1100px) calc(50vw - 60px), 438px" width="880" height="880" alt="הלה איינהורן">
+        <img class="about__photo" src="assets/about.webp" srcset="assets/about-440.webp 440w, assets/about.webp 880w" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1100px) calc(50vw - 60px), 438px" width="880" height="880" alt="הלה איינהורן" loading="lazy">
         <div class="about__body">
           <p class="about__text">נעים מאוד, אני הלה איינהורן, עורכת דין ומגשרת מרמת השרון, עם מומחיות בניהול משא ומתן ויישוב סכסוכים. מעניקה ליווי משפטי בעסקאות מקרקעין והתחדשות עירונית באזור השרון, המרכז וברחבי הארץ.</p>
           <p class="about__text">עולם הנדל"ן והמשפט מלווה לרוב בהתלבטויות ובמונחים מורכבים, והמטרה שלי היא לייצר עבורך תהליך ברור, נגיש ובטוח.</p>
