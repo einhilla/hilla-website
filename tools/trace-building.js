@@ -135,18 +135,9 @@ ${bands.map((b, k) => `<g class="band" data-band="${k}">${b.map(p).join('')}</g>
 fs.writeFileSync(OUT, svg);
 fs.rmSync(tmp, { recursive: true });
 
-// The hero inlines the drawing (CSS has to reach the paths), so refresh it in index.html too
-const HTML = path.join(ROOT, 'index.html');
-const START = /<!-- building:start[^>]*-->/;
-const END = '<!-- building:end -->';
-const html = fs.readFileSync(HTML, 'utf8');
-const art = svg.slice(svg.indexOf('<g id="b-art"'), svg.lastIndexOf('</svg>')).trim();
-const startMatch = html.match(START);
-if (startMatch && html.includes(END)) {
-  const from = startMatch.index + startMatch[0].length;
-  fs.writeFileSync(HTML, html.slice(0, from) + '\n' + art + '\n' + html.slice(html.indexOf(END)));
-  console.log('updated index.html');
-}
+// The hero loads this file (hero.js), so nothing else needs updating. Bump the ?v= on
+// <svg class="building" data-src="assets/building.svg?v=…"> in index.html so returning
+// visitors get the new drawing rather than the copy their browser keeps for a week.
 console.log(`structure: ${structure.length} paths`);
 details.forEach((r) => console.log(`${r.id}: ${r.paths.length} paths`));
 console.log(`line bands: ${bands.length} (${bands.reduce((n, b) => n + b.length, 0)} paths)`);

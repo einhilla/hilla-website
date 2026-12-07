@@ -2,7 +2,25 @@
 // house is drawn from the ground up.
 // With reduced motion (OS setting or the accessibility toolbar) the house is shown
 // complete and does not move.
+//
+// The drawing's lines (about 390 KB) aren't in index.html, so search engines and AI tools
+// reach the page's text at once. They're loaded here from assets/building.svg into the
+// empty <svg class="building"> frame, which already holds the drawing's place in the layout.
 (function () {
+  const frame = document.querySelector('#hero svg.building');
+  if (!frame || !frame.dataset.src) return;
+  fetch(frame.dataset.src)
+    .then((res) => (res.ok ? res.text() : Promise.reject(new Error(res.status))))
+    .then((text) => {
+      const art = new DOMParser().parseFromString(text, 'image/svg+xml').documentElement;
+      frame.append(...[...art.childNodes].map((node) => document.importNode(node, true)));
+      drawBuilding();
+    })
+    // Decorative: if it can't load, the hero simply shows without it
+    .catch(() => {});
+})();
+
+function drawBuilding() {
   const hero = document.getElementById('hero');
   const root = document.documentElement;
   const reduceMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -124,7 +142,7 @@
 
   render(0);
   requestAnimationFrame(tick);
-})();
+}
 
 // Header gets a solid backdrop only once the hero has scrolled out from under it.
 (function () {
