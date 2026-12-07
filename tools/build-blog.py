@@ -1,9 +1,10 @@
 # Build the blog post pages from Google Doc tabs exported as HTML
 # (https://docs.google.com/document/d/<id>/export?format=html&tab=t.<tab>),
 # using blog-dira-mekablan.html as the page template. Also rewrites the home
-# page blog cards and the list in blog-posts.js. Usage:
+# page blog cards and the list in blog-posts.js, then runs tools/seo.py for the
+# preview tags, structured data, sitemap.xml and llms.txt. Usage:
 #   python3 tools/build-blog.py <folder with a1.html, a2.html…> .
-import re, html, math, sys, json
+import re, html, math, sys, json, os, subprocess
 docdir, site = sys.argv[1], sys.argv[2]
 
 POSTS = [  # (export file, page slug)
@@ -144,10 +145,6 @@ for f, slug in POSTS:
     page = tpl[:a] + article + tpl[b:]
     page = re.sub(r"<title>.*?</title>", lambda m: f"<title>{esc(title)} – הלה איינהורן, עורכת דין</title>", page, 1)
     page = re.sub(r'<meta name="description" content="[^"]*">', lambda m: f'<meta name="description" content="{attr(desc)}">', page, 1)
-    page = re.sub(r'<meta property="og:title" content="[^"]*">', lambda m: f'<meta property="og:title" content="{attr(title)}">', page, 1)
-    page = re.sub(r'<meta property="og:description" content="[^"]*">', lambda m: f'<meta property="og:description" content="{attr(desc)}">', page, 1)
-    page = re.sub(r'<link rel="canonical" href="[^"]*">', lambda m: f'<link rel="canonical" href="https://www.ein-law.com/{slug}">', page, 1)
-    page = re.sub(r'<meta property="og:url" content="[^"]*">', lambda m: f'<meta property="og:url" content="https://www.ein-law.com/{slug}">', page, 1)
     open(f"{site}/{slug}.html", "w", encoding="utf-8").write(page)
     listing.append({"href": slug, "title": title})
     cards += f'''          <li class="post-card">
@@ -171,3 +168,7 @@ js = open(f"{site}/blog-posts.js", encoding="utf-8").read()
 lst = "var BLOG_POSTS = [\n" + ",\n".join(f'  {{ href: {json.dumps(p["href"])}, title: {json.dumps(p["title"], ensure_ascii=False)} }}' for p in listing) + "\n];"
 js = re.sub(r"var BLOG_POSTS = \[.*?\];", lambda m: lst, js, 1, re.S)
 open(f"{site}/blog-posts.js", "w", encoding="utf-8").write(js)
+
+# Canonical, link-preview tags, structured data, sitemap.xml and llms.txt for every page.
+# A new post also needs its share image: assets/og/<image name>.jpg, 1200×630 JPG.
+subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "seo.py"), site], check=True)

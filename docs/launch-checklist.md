@@ -37,7 +37,7 @@ Tick items off with `[x]` as they're done.
 
 ## Google search
 
-Already in the code: `robots.txt`, `sitemap.xml`, a canonical address on every page, business details for Google (home page), and `worker.js`, which sends the old Wix addresses Google has indexed (`/אודות`, `/תחומי-עיסוק`, `/מאמרים`, `/post/…`) to the new pages.
+Already in the code: `robots.txt`, `sitemap.xml`, `llms.txt` (a plain summary for AI assistants), a canonical address, link-preview image and structured data on every page (business, Hilla, each article and its FAQ; written by `tools/seo.py`), and `worker.js`, which sends the old Wix addresses Google has indexed (`/אודות`, `/תחומי-עיסוק`, `/מאמרים`, `/post/…`) to the new pages.
 
 - [ ] Go live: deploy, so www.ein-law.com serves this site instead of Wix (today it still serves the old Wix site)
 - [ ] Cloudflare → ein-law.com → Rules → Redirect Rules: add the "Redirect from root to WWW" template, so `ein-law.com` sends visitors (and Google) to `www.ein-law.com`
@@ -47,12 +47,20 @@ Already in the code: `robots.txt`, `sitemap.xml`, a canonical address on every p
 - [ ] Search Console → URL inspection: inspect `https://www.ein-law.com/` and click "Request indexing"
 - [ ] Google Business Profile (business.google.com): claim or update the listing with the same name, phone and address as the site; this drives the map results for "עורכת דין רמת השרון"
 - [ ] After 1–2 weeks: Search Console → Pages shows the new pages indexed, and searching `site:ein-law.com` lists them
-- [ ] Each new blog post: add it to `sitemap.xml`
+- [ ] Each new blog post: `tools/build-blog.py` runs `tools/seo.py`, which updates `sitemap.xml`, `llms.txt` and the page's tags. Add its share image first: `assets/og/<image name>.jpg`, 1200×630 JPG
+- [ ] After going live: test the home page and one article in Google's Rich Results Test (search.google.com/test/rich-results)
+- [ ] Bing Webmaster Tools (bing.com/webmasters): import the site from Search Console. Bing's index also feeds ChatGPT and Copilot search
+
+## AI search (ChatGPT, Claude, Perplexity, Gemini)
+
+- [ ] Cloudflare → ein-law.com → AI Crawl Control: Cloudflare can block AI crawlers on new domains. Allow the search and user-request bots (OAI-SearchBot, ChatGPT-User, Claude-SearchBot, Claude-User, PerplexityBot, Perplexity-User), or the site can't be quoted in AI answers. Blocking only the *training* bots (GPTBot, ClaudeBot, Google-Extended) is fine if preferred
+- [ ] Check after going live: https://www.ein-law.com/llms.txt opens
+- [ ] Link previews: paste https://www.ein-law.com/ into the Facebook Sharing Debugger (developers.facebook.com/tools/debug) and LinkedIn Post Inspector (linkedin.com/post-inspector), and send it in a WhatsApp message, to see the picture card
 
 ## Also still open (found in the code)
 
 - [ ] Real WhatsApp number in the footer of every page — replace `972XXXXXXXXX`
 - [ ] Footer lead text is still a draft ("אולי משפט קצר בסגנון…")
 - [x] Add `og:url` to the blog pages (done; the domain is www.ein-law.com)
-- [ ] Add `og:image` (full `https://` URL to a 1200×630 JPG) to the home page and blog pages
+- [x] Add `og:image` to the home page and blog pages (`assets/og/`)
 - [ ] Optional: give each blog article its own photo (they share one stock photo for now)
