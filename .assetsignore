@@ -12,3 +12,5 @@ docs
 tools
 design-system.html
 worker.js
+# Source image for tools/trace-building.js (it writes assets/building.svg, which the site uses)
+assets/building.png
