@@ -24,14 +24,16 @@ Tick items off with `[x]` as they're done.
 
 ## Connect analytics — `analytics.js`
 
+- [x] Paste the Tag Manager container ID into `GTM_ID` (`GTM-56ZD2X34`, added 7 Dec 2026)
 - [ ] Create a GA4 property and web data stream for the live domain
-- [ ] Paste the Measurement ID (`G-XXXXXXXXXX`) into `GA_ID`
-- [ ] Create a Clarity project for the live domain
+- [ ] In Tag Manager, add a **Google tag** with the GA4 Measurement ID (`G-XXXXXXXXXX`), trigger **All Pages**, then **Submit → Publish** the container (nothing reaches GA until it's published)
+- [ ] Don't add Clarity as a tag in Tag Manager: `analytics.js` already loads it
+- [x] Create a Clarity project for the live domain
 - [x] Paste the Project ID into `CLARITY_ID` (`znc8n2r3rm`, added 7 Dec 2026)
 - [ ] In Clarity → Settings → Masking, set masking to **Strict** (the privacy page promises typed text isn't saved)
 - [ ] After deploying, open the live site and confirm a visit shows up in GA → Reports → Realtime
 - [ ] Confirm Clarity shows a recording within ~2 hours
-- [ ] Note: nothing loads on `localhost`, so test on the live domain only
+- [ ] Note: nothing loads on `localhost`, so test on the live domain only (Tag Manager's Preview mode also works there)
 
 ## Google search
 
