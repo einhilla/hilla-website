@@ -7,7 +7,9 @@
   "main": "worker.js",
   "assets": {
     "directory": "./",
-    "binding": "ASSETS"
+    "binding": "ASSETS",
+    // An address with no page gets 404.html (with a 404 status, so Google doesn't index it).
+    "not_found_handling": "404-page"
   },
   // Keeps the temporary *.workers.dev address working as a preview link.
   "workers_dev": true,

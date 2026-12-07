@@ -11,7 +11,7 @@
   box.setAttribute('aria-label', 'הודעה על שימוש בעוגיות');
   box.innerHTML =
     '<p class="cookie-notice__text">האתר משתמש בעוגיות (Cookies) לניתוח שימוש, כדי לשפר את חוויית הגלישה. ' +
-    '<a href="privacy">למדיניות הפרטיות</a></p>' +
+    '<a href="/privacy">למדיניות הפרטיות</a></p>' +
     '<button type="button" class="cookie-notice__ok">הבנתי</button>';
 
   // Right after the skip link, so keyboard and screen-reader users meet it early
