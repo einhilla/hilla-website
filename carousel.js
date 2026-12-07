@@ -25,5 +25,6 @@ document.querySelectorAll('.carousel').forEach((carousel) => {
 
   track.addEventListener('scroll', update, { passive: true });
   window.addEventListener('resize', update);
-  update();
+  // First check on the next frame, once the page is laid out (no forced layout mid-load)
+  requestAnimationFrame(update);
 });

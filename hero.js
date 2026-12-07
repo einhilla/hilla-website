@@ -167,6 +167,7 @@ function drawBuilding() {
   };
   window.addEventListener('scroll', update, { passive: true });
   window.addEventListener('resize', update);
-  // First check on the next frame, once the page is laid out, not mid-load
-  requestAnimationFrame(update);
+  // A page opened at the top is still on the hero: no need to measure while it loads.
+  // (A page restored lower down, or opened at a #section, fires a scroll event.)
+  if (window.scrollY > 0) requestAnimationFrame(update);
 })();

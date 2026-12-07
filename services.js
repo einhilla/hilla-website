@@ -94,7 +94,8 @@
     // the reserved box, which has extra room at the bottom for an open item
     list.parentElement.style.setProperty('--services-rows', closed + 'px');
   }
-  reserveHeight();
+  // The observer also runs once right away (after layout, before the first paint),
+  // which sets the starting height
   new ResizeObserver(() => {
     if (!items.some((item) => item._anim)) reserveHeight();
   }).observe(list.parentElement);
