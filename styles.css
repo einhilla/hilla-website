@@ -125,15 +125,9 @@ html.a11y-no-motion { scroll-behavior: auto; }
   text-decoration: none;
 }
 
-/* Underline on hover, and on keyboard focus so keyboard users get the same cue */
+/* Lighter text on hover, like the blog card titles; keyboard focus also keeps the outline */
 .site-header__link:hover,
-.site-header__link:focus-visible {
-  color: var(--ink);
-  text-decoration: underline;
-  text-decoration-color: #004b54;
-  text-decoration-thickness: 4px;
-  text-underline-offset: 4px;
-}
+.site-header__link:focus-visible { color: var(--text-soft); }
 
 /* Contact pill, three sizes on a 4px grid. In every size: height = line-height +
    2 × vertical padding, icon = line-height (28px in L), the icon side (right, RTL start)
